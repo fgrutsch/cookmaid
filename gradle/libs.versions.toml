@@ -9,7 +9,7 @@ androidx-activity = "1.13.0"
 androidx-lifecycle = "2.11.0"
 
 # Compose
-composeMultiplatform = "1.13.0-beta01"
+composeMultiplatform = "1.13.0-rc01"
 material3 = "1.13.0-beta01"
 navigation3 = "1.2.0-alpha02"
 
