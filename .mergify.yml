@@ -2,12 +2,12 @@ pull_request_rules:
   - name: merge dependabot PRs
     conditions:
       - 'author=dependabot[bot]'
-      - 'status-success=Detekt'
-      - 'status-success=Core'
-      - 'status-success=Shared UI'
-      - 'status-success=WebApp'
-      - 'status-success=Server'
-      - 'status-success=Android'
+      - 'check-success=Detekt'
+      - 'check-success=Core'
+      - 'check-success=Shared UI'
+      - 'check-success=WebApp'
+      - 'check-success=Server'
+      - 'check-success=Android'
     actions:
       merge:
         method: squash
